@@ -1,0 +1,8 @@
+div a.active {
+    color: brown;
+    text-decoration: none;
+}
+ .root-div {
+    display: flex;
+    gap: 50px;
+ }
